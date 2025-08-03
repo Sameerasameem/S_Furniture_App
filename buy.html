@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Furniture App UI</title>
+  <link rel="stylesheet" href="./b5style.css">
+</head>
+<body>
+
+   
+      <form class="search-bar" action="search.html" method="get">
+  <input type="text" name="q" placeholder="Search for furniture..." required />
+    <button type="button" onclick="goToSecondPage()">🔍</button>
+
+</form>
+<section class="banner">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.ozY7ow8IoduRcp5zXbiU8AHaEE?pid=Api&P=0&h=180" alt="Furniture Banner">
+    <div class="banner-text">
+      <h2>Furniture as cozy as the weather!</h2>
+      <p>Up to <strong>25% Off</strong></p>
+      <button>Buy Now</button>
+      <p class="subtext">Free Delivery & Installation • 300+ Designs</p>
+    </div>
+  </section>
+<main class="categories">
+    <h2>Buy Furniture</h2>
+    <div class="container">
+    <div class="grid">
+      <div class="card">
+         
+      <img src="https://1.bp.blogspot.com/-AlyL3usD6LM/UdwZ16anfDI/AAAAAAAAB2c/kG_Ovkd21z4/s1600/2013-Luxury-Living-Room-in-Elegant-Design.jpg" alt="Living Room" class="category-image">
+      <p>Living Room</p>
+      </div>
+      <div class="card">
+        <img src="https://www.thespruce.com/thmb/c40tWISNodrppPd_leBNNOqnk7U=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc()/SPR-dark-green-bedroom-ideas-6830669-hero-01-0b788dc25f2a47b090ad7636999c8e5b.jpg" alt="Bedroom" class="category-image">
+      
+       <p>Bedroom</p>
+    </div>
+     <div class="card">
+          <div class="item new"></div>
+         
+      <img src="https://tse1.mm.bing.net/th/id/OIP.mFa5vLi2rcCtGPIvsPaDCAHaE8?pid=Api&P=0&h=180" alt="Living Room" class="category-image">
+      
+     
+     <p>Premium</p>
+      </div>
+      <div class="card">
+        <img src = "https://m.media-amazon.com/images/I/71Aj1ym5mlL.jpg" alt="Office" class="category-image">
+        <p>Storage</p>
+        </div>
+        <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.nmWc7SlQYKMM1s8uTuyoaQHaFR?pid=Api&P=0&h=180" alt="Kitchen" class="category-image">
+            <p>Study</p>
+            </div>
+      <div class="card">
+        <img src ="https://tse3.mm.bing.net/th/id/OIP.AJrFMn5hojnSEUzXOT3uBAHaE7?pid=Api&P=0&h=180" alt="Dining Room" class="category-image">
+      <p>Dinning Room</p>
+      </div>
+      <div class="card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.f1mGyaN83n3-aZDTzXPPdAHaHa?pid=Api&P=0&h=180v" alt="Outdoor" class="category-image">
+      <p>Tables</p> 
+      </div>
+      <div class="card">
+        <img src="https://static.vecteezy.com/system/resources/previews/024/097/935/original/best-deal-badge-with-glossy-gradient-illustration-best-deal-seal-best-deal-label-emblem-logo-button-sticker-card-design-element-vector.jpg" alt="Best Deals" class="category-image">
+      
+       <p>Best Deals</p>
+       </div>
+       <div class="card">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/91ZQfpNKrcL._SL1500_.jpg" alt="Sofa" class="category-image">
+
+      <p>Mattress</p>
+      </div>
+      <div class="card">
+        <div class="item new"></div>
+        <img src="https://cdn.mrplates.com/images/share/230f2d40005c11e69f4722000a913bfa/17420.png" alt="Sofa" class="category-image">
+      <p>Z Rated</p>
+      </div>
+      </div>
+      </div>
+    </div>
+  </main>
+<div class="bottom-nav">
+
+
+
+
+
+  <a href="#" class="nav-item">
+    <img src="https://cdn-icons-png.flaticon.com/128/1077/1077114.png" alt="Profile" />
+    <p>Profile</p>
+  </a>
+  <a href="#" class="nav-item">
+    <img src="https://cdn-icons-png.flaticon.com/128/992/992651.png" alt="Buy" />
+    <p>Buy</p>
+  </a>
+   <a href="#" class="nav-item "> 
+    <button type="button" onclick="goToSecondPage()"><img src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" alt="Home" /></button>
+    <p>Home</p>
+  </a>
+  <a href="#" class="nav-item">
+    <img src="https://cdn-icons-png.flaticon.com/128/891/891462.png" alt="Rent" />
+    <p>Cart</p>
+    </a>
+    <a href="#" class="nav-item">
+    <img src="https://cdn-icons-png.flaticon.com/128/1828/1828911.png" alt="UNLMTD" />
+  <p>UNLMTD</p>
+</a>
+<script>
+  window.onload = function() {
+    function goToSecondPage() {
+    
+
+      window.location.href = "first.html"; 
+       
+    }
+    window.goToSecondPage = goToSecondPage;
+  }
+</script>
+</body>
+</html>

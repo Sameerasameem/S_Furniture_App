@@ -1,0 +1,134 @@
+.search-bar input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+.header {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.login-card {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-placeholder {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  margin-right: 15px;
+}
+
+.login-info p {
+  margin: 2px 0;
+}
+
+.subtext {
+  color: #888;
+  font-size: 14px;
+}
+
+.login-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: 2px solid #00aab4;
+  background: none;
+  color: #00aab4;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.button-card .option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.button-card .option:last-child {
+  border-bottom: none;
+}
+
+.arrow {
+  font-size: 18px;
+  color: #00aab4;
+}
+.version, .copyright {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.links {
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.links a {
+  color: #00aab4;
+  text-decoration: none;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+
+.nav item{
+    text-align:center;
+    font-size:12px;
+    color:#666
+}
+
+.nav-item.active{
+    color:#00aab4;
+    
+}
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #555;
+  text-decoration: none;
+}
+
+.nav-item img {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 2px;
+}
+
+.nav-item.active {
+  color: #00aaff;
+}
+
+.nav-item.active img {
+  filter: brightness(0) saturate(100%) invert(42%) sepia(94%) saturate(488%) hue-rotate(165deg) brightness(94%) contrast(91%);
+}
+
+

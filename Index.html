@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="main">
+    <form class="form" onsubmit="handleLogin(event)">
+      <h1 class="text-center">LOGIN</h1>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required />
+      </div>
+      <p><a class="link" href="#">Forgot Password</a></p>
+      <p class="text-center">
+        Don't have an account? <a class="link" href="#">Sign up</a>
+      </p>
+      <button type="submit">Continue</button>
+    </form>
+  </div>
+
+  <script>
+    function handleLogin(event) {
+      event.preventDefault();  // stop form submission
+      const email = document.getElementById('email').value;
+      const pwd = document.getElementById('password').value;
+      // TODO: Replace with real validation logic
+      if (email && pwd) {
+        window.location.replace("first.html");
+      } else {
+        alert("Please enter valid credentials!");
+      }
+    }
+  </script>
+</body>
+</html>

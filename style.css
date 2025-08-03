@@ -1,0 +1,98 @@
+:root {
+  --clr-primary: #10a37f;
+  --clr-neutral-200: #c2c8d0;
+  --clr-neutral-300: #999;
+  --transition: 0.2s ease;
+  --br: 3px;
+}
+.main{
+    background-color: rgb(236, 240, 232);
+    padding:5px 60px;
+    border-radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+    background-color: #a4bb90;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  margin-block: 4rem;
+}
+
+.form-group {
+  position: relative;
+}
+
+input,
+button[type="submit"] {
+  text-align: center;
+  border-radius: var(--br);
+  padding: 16px;
+  font: inherit;
+}
+
+input {
+  text-align: center;
+  display: block;
+  width: 300px;
+  border: 1px solid var(--clr-neutral-200);
+  transition: var(--transition);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--clr-primary);
+}
+
+label {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  color: var(--clr-neutral-300);
+  font-size: 16px;
+  pointer-events: none;
+  transition: var(--transition);
+}
+
+input:focus ~ label,
+input:valid ~ label {
+  top: -10px;
+  left: 12px;
+  font-size: 12px;
+  background-color: #fff;
+  color: var(--clr-primary);
+  padding: 0 4px;
+}
+
+ button[type="submit"] {
+  background-color: var(--clr-primary);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;         /* Optional */
+  justify-content: center; /* Optional: centers horizontally */
+  align-items: center;     /* Optional: centers vertically */
+  text-align: center;      /* Good to have, but secondary */
+  padding: 10px 20px;
+}
+
+
+.link {
+  color: var(--clr-primary);
+  text-decoration: none;
+}
+
+.text-center {
+  text-align: center;
+}
